@@ -1,0 +1,48 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-title>
+      Figuras Geométricas
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="bienvenida">
+
+    <h1>Calculadora de perímetros</h1>
+
+    <p>
+      Bienvenido a nuestra aplicación.
+      Seleccione una figura geométrica para calcular su perímetro.
+    </p>
+
+  </div>
+
+  <ion-item>
+    <ion-label>Seleccione una figura</ion-label>
+
+    <ion-select
+      [(ngModel)]="figuraSeleccionada"
+      placeholder="Elegir figura">
+
+      <ion-select-option value="circulo">
+        Círculo
+      </ion-select-option>
+
+      <ion-select-option value="triangulo">
+        Triángulo escaleno
+      </ion-select-option>
+
+    </ion-select>
+  </ion-item>
+
+  <div *ngIf="figuraSeleccionada === 'circulo'">
+    <app-circulo></app-circulo>
+  </div>
+
+  <div *ngIf="figuraSeleccionada === 'triangulo'">
+    <app-triangulo></app-triangulo>
+  </div>
+
+</ion-content>

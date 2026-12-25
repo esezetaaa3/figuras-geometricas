@@ -1,0 +1,73 @@
+<ion-card>
+
+  <ion-card-header>
+    <ion-card-title>
+      Perímetro del triángulo escaleno
+    </ion-card-title>
+  </ion-card-header>
+
+  <ion-card-content>
+
+    <ion-img
+  src="assets/imagenes/triangulo.png"
+  alt="Figura de un triángulo escaleno">
+</ion-img>
+
+    <p>
+      El triángulo escaleno es una figura geométrica
+      que tiene sus tres lados de diferente longitud.
+    </p>
+
+    <p>
+      Fórmula: lado A + lado B + lado C
+    </p>
+
+    <ion-item>
+      <ion-label position="stacked">Lado A</ion-label>
+      <ion-input
+        type="number"
+        [(ngModel)]="ladoA"
+        placeholder="Ingrese lado A">
+      </ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Lado B</ion-label>
+      <ion-input
+        type="number"
+        [(ngModel)]="ladoB"
+        placeholder="Ingrese lado B">
+      </ion-input>
+    </ion-item>
+
+    <ion-item>
+      <ion-label position="stacked">Lado C</ion-label>
+      <ion-input
+        type="number"
+        [(ngModel)]="ladoC"
+        placeholder="Ingrese lado C">
+      </ion-input>
+    </ion-item>
+
+    <ion-button
+      expand="block"
+      (click)="calcular()">
+      Calcular perímetro
+    </ion-button>
+
+    <ion-text color="success" *ngIf="resultado !== null">
+      <h2>
+        El perímetro es: {{ resultado | number:'1.2-2' }}
+      </h2>
+    </ion-text>
+
+    <ion-text color="danger" *ngIf="mostrarError">
+      <p>
+        Ingrese tres lados positivos que formen
+        un triángulo válido.
+      </p>
+    </ion-text>
+
+  </ion-card-content>
+
+</ion-card>

@@ -1,0 +1,26 @@
+.bienvenida {
+  text-align: center;
+  margin: 25px 10px;
+}
+
+h1 {
+  color: var(--ion-color-primary);
+  font-weight: bold;
+  font-size: 26px;
+}
+
+p {
+  color: var(--ion-color-medium);
+  line-height: 1.6;
+}
+
+ion-item {
+  margin-top: 20px;
+  border-radius: 10px;
+}
+
+app-circulo,
+app-triangulo {
+  display: block;
+  margin-top: 20px;
+}
